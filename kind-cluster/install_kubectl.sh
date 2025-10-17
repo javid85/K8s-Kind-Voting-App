@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Variables
-VERSION="v1.30.0"
+VERSION="v1.31.0"
 URL="https://dl.k8s.io/release/${VERSION}/bin/linux/amd64/kubectl"
 INSTALL_DIR="/usr/local/bin"
 
@@ -12,6 +12,6 @@ sudo mv kubectl $INSTALL_DIR/
 kubectl version --client
 
 # Clean up
-rm -f kubectl
+rm -rf kubectl
 
 echo "kubectl installation complete."
